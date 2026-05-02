@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="image/logo.png">
+    <title>Pixel - Blog & News</title>
+</head>
+
+<body>
+    <!-- Scripts -->
+    <script src="js/vendor/jquery.min.js"></script>
+
+    <!-- Header -->
+    <header class="fixed-top bg-accent-opacity">
+        <div class="r-container">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid ps-3">
+                    <div class="logo-container">
+                        <a class="navbar-brand" href="https://prositus.rometheme.pro/html/"><img src="image/logo.png" alt="" class="img-fluid"></a>
+                    </div>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <i class="fa-solid fa-bars-staggered accent-color-2"></i>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-4 gap-1">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    About Us
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="about.html">About Us</a></li>
+                                    <li><a class="dropdown-item" href="team.html">Team</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Services
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="services.html">Services</a></li>
+                                    <li><a class="dropdown-item" href="service_detail.html">Service Details</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Pages
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="price_plan.html">Pricing Plan</a></li>
+                                    <li><a class="dropdown-item" href="faq.html">FAQs</a></li>
+                                    <li><a class="dropdown-item" href="404.html">404 Error</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Project
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="project.html">Projects</a></li>
+                                    <li><a class="dropdown-item" href="project_detail.html">Project Details</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Blog
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item active" href="blog.html">Blog</a></li>
+                                    <li><a class="dropdown-item" href="single_blog.html">Single Post</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- End Header -->
+
+    <!-- Main -->
+    <main>
+        <!-- Banner -->
+        <div class="section position-relative"
+            style="background-image: url(image/dummy-img-1920x900.jpg); height: 70vh;">
+            <div class="bg-overlay"></div>
+            <div class="r-container h-100 position-relative" style="z-index: 2;">
+                <div class="d-flex flex-column w-100 h-100 justify-content-center align-items-center mx-auto text-center text-white gap-4"
+                    style="max-width: 895px;">
+                    <h2 class="font-1 m-0">Blog & News</h2>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Blog & News</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <!-- Blog -->
+        <div class="section">
+            <div class="r-container d-flex flex-column gap-4">
+                <div class="d-flex flex-column gap-4 mx-auto mb-4 text-center justify-content-center align-items-center" style="max-width: 667px;">
+                    <span class="font-2 accent-color">BLOG & NEWS</span>
+
+                    <h2 class="fw-semibold">Updates in the Visual World</h2>
+                    <p>Etiam porta sem malesuada magna mollis euismod. Cras justo odio, dapibus ac facilisis in,
+                        egestas eget quam. Nulla vitae elit libero, a pharetra augue.
+                    </p>
+                </div>
+                <div class="d-flex flex-xl-row flex-column-reverse gap-3">
+                    <div class="col mb-3">
+                        <div class="d-flex flex-column gap-3">
+                            <img src="image/dummy-img-600x400.jpg" alt="image" class="img-fluid">
+                            <div class="d-flex flex-column gap-3">
+                                <div class="d-flex flex-row gap-5">
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-user accent-color"></i>
+                                        <span class="accent-color">Rometheme</span>
+                                    </div>
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-calendar-days accent-color"></i>
+                                        <span class="accent-color">23, Jan 2024</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex flex-column gap-3 mb-3">
+                                    <h5>Videography Techniques Produce Amazing Results</h5>
+                                    <a href="" class="font-1 fs-6 fw-semibold accent-color">READ MORE <i
+                                            class="fa-solid fa-chevron-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-3">
+                        <div class="d-flex flex-column gap-3">
+                            <img src="image/dummy-img-600x400.jpg" alt="image" class="img-fluid">
+                            <div class="d-flex flex-column gap-3">
+                                <div class="d-flex flex-row gap-5">
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-user accent-color"></i>
+                                        <span class="accent-color">Rometheme</span>
+                                    </div>
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-calendar-days accent-color"></i>
+                                        <span class="accent-color">23, Jan 2024</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex flex-column gap-3 mb-3">
+                                    <h5>Exclusive Interview with a Renowned Photographer</h5>
+                                    <a href="" class="font-1 fs-6 fw-semibold accent-color">READ MORE <i
+                                            class="fa-solid fa-chevron-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-3 ps-xl-5">
+                        <div class="d-flex flex-column gap-3">
+                            <img src="image/dummy-img-600x400.jpg" alt="image" class="img-fluid">
+                            <div class="d-flex flex-column gap-3">
+                                <div class="d-flex flex-row gap-5">
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-user accent-color"></i>
+                                        <span class="accent-color">Rometheme</span>
+                                    </div>
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-calendar-days accent-color"></i>
+                                        <span class="accent-color">23, Jan 2024</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex flex-column gap-3 mb-3">
+                                    <h5>Photography and Videography Giants Join Forces for Innovation Summit!</h5>
+                                    <a href="" class="font-1 fs-6 fw-semibold accent-color">READ MORE <i
+                                            class="fa-solid fa-chevron-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex flex-xl-row flex-column-reverse gap-3">
+                    <div class="col mb-3">
+                        <div class="d-flex flex-column gap-3">
+                            <img src="image/dummy-img-600x400.jpg" alt="image" class="img-fluid">
+                            <div class="d-flex flex-column gap-3">
+                                <div class="d-flex flex-row gap-5">
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-user accent-color"></i>
+                                        <span class="accent-color">Rometheme</span>
+                                    </div>
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-calendar-days accent-color"></i>
+                                        <span class="accent-color">23, Jan 2024</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex flex-column gap-3 mb-3">
+                                    <h5>The Latest Trends for Model Photos in 2024</h5>
+                                    <a href="" class="font-1 fs-6 fw-semibold accent-color">READ MORE <i
+                                            class="fa-solid fa-chevron-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-3">
+                        <div class="d-flex flex-column gap-3">
+                            <img src="image/dummy-img-600x400.jpg" alt="image" class="img-fluid">
+                            <div class="d-flex flex-column gap-3">
+                                <div class="d-flex flex-row gap-5">
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-user accent-color"></i>
+                                        <span class="accent-color">Rometheme</span>
+                                    </div>
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-calendar-days accent-color"></i>
+                                        <span class="accent-color">23, Jan 2024</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex flex-column gap-3 mb-3">
+                                    <h5>Tips and Tricks for Caring for a Photo Camera</h5>
+                                    <a href="" class="font-1 fs-6 fw-semibold accent-color">READ MORE <i
+                                            class="fa-solid fa-chevron-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-3 ps-xl-5">
+                        <div class="d-flex flex-column gap-3">
+                            <img src="image/dummy-img-600x400.jpg" alt="image" class="img-fluid">
+                            <div class="d-flex flex-column gap-3">
+                                <div class="d-flex flex-row gap-5">
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-user accent-color"></i>
+                                        <span class="accent-color">Rometheme</span>
+                                    </div>
+                                    <div class="d-flex flex-row gap-2 align-items-center">
+                                        <i class="fa-solid fa-sm fa-calendar-days accent-color"></i>
+                                        <span class="accent-color">23, Jan 2024</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex flex-column gap-3 mb-3">
+                                    <h5>Taking the Right Shooting Angle for Video Bloggers</h5>
+                                    <a href="" class="font-1 fs-6 fw-semibold accent-color">READ MORE <i
+                                            class="fa-solid fa-chevron-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section Counter -->
+        <div class="section bg-accent pt-0">
+            <div class="r-container">
+                <div class="row row-cols-xl-4 row-cols-1 text-center">
+                    <div class="col mb-3">
+                        <h1 class="fw-bold accent-color">850<sup>+</sup></h1>
+                        <h5>Satisfied Clients</h5>
+                    </div>
+                    <div class="col mb-3">
+                        <h1 class="fw-bold accent-color">500<sup>+</sup></h1>
+                        <h5>Project Done</h5>
+                    </div>
+                    <div class="col mb-3">
+                        <h1 class="fw-bold accent-color">40<sup>+</sup></h1>
+                        <h5>Award Winning</h5>
+                    </div>
+                    <div class="col mb-3">
+                        <h1 class="fw-bold accent-color">80<sup>+</sup></h1>
+                        <h5>Profesional Team</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section CTA -->
+        <div class="section position-relative bg-attach-fixed"
+            style="background-image: url(image/dummy-img-1920x900.jpg);">
+            <div class="bg-overlay"></div>
+            <div class="r-container position-relative py-5" style="z-index: 2;">
+                <div class="d-flex flex-column mx-auto text-center align-items-center text-white gap-4"
+                    style="max-width: 1000px;">
+                    <h2 class="font-1 text-white">Ready to Shine?
+                        Let's Create Magic Together!
+                    </h2>
+                    <p class="col-9 col-lg-9">
+                        Etiam porta sem malesuada magna mollis euismod. Cras justo odio, dapibus ac facilisis in,
+                        egestas eget quam. Nulla vitae elit libero, a pharetra augue.
+                    </p>
+                    <div>
+                        <a href="contact.html" class="btn btn-accent px-5 py-3">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQs -->
+        <div class="section">
+            <div class="r-container">
+                <div class="d-flex flex-column gap-4 mx-auto mb-4">
+                    <div class="row row-cols-lg-2 row-cols-1 align-items-center">
+                        <div class="col col-xl-7 mb-3">
+                            <div class="d-flex flex-column gap-4 mx-auto" style="max-width: 867px;">
+                                <span class="accent-color">FAQs</span>
+                                <h3>Frequently Asked Question</h3>
+                                <p>Etiam porta sem malesuada magna mollis euismod. Cras justo odio, dapibus ac facilisis
+                                    in, egestas eget quam. Nulla vitae elit libero, a pharetra augue.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row row-cols-lg-2 row-cols-1">
+                    <div class="col mb-3">
+                        <div class="accordion d-flex flex-column gap-4" id="faqAccordion1">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                        How can I contact the photographer or videographer ?
+                                    </button>
+                                </h2>
+                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion1">
+                                    <div class="accordion-body">
+                                        Etiam porta sem malesuada magna mollis euismod. Cras justo odio, dapibus ac
+                                        facilisis in, egestas eget quam. Nulla vitae elit libero, a pharetra augue.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                        What types of photography and videography services ?
+                                    </button>
+                                </h2>
+                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion1">
+                                    <div class="accordion-body">
+                                        Etiam porta sem malesuada magna mollis euismod. Cras justo odio, dapibus ac
+                                        facilisis in, egestas eget quam. Nulla vitae elit libero, a pharetra augue.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                        How can I view the portfolio on the website ?
+                                    </button>
+                                </h2>
+                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion1">
+                                    <div class="accordion-body">
+                                        Etiam porta sem malesuada magna mollis euismod. Cras justo odio, dapibus ac
+                                        facilisis in, egestas eget quam. Nulla vitae elit libero, a pharetra augue.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                                        Can I book photography or videography services ?
+                                    </button>
+                                </h2>
+                                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion1">
+                                    <div class="accordion-body">
+                                        Etiam porta sem malesuada magna mollis euismod. Cras justo odio, dapibus ac
+                                        facilisis in, egestas eget quam. Nulla vitae elit libero, a pharetra augue.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq9" aria-expanded="false" aria-controls="faq9">
+                                        Are customer reviews and testimonials available ?
+                                    </button>
+                                </h2>
+                                <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion1">
+                                    <div class="accordion-body">
+                                        Etiam porta sem malesuada magna mollis euismod. Cras justo odio, dapibus ac
+                                        facilisis in, egestas eget quam. Nulla vitae elit libero, a pharetra augue.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-3">
+                        <div class="accordion d-flex flex-column gap-4" id="faqAccordion2">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq5" aria-expanded="true" aria-controls="faq5">
+                                        How can I download or purchase photos and videos ?
+                                    </button>
+                                </h2>
+                                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion2">
+                                    <div class="accordion-body">
+                                        Phasellus eget arcu venenatis, tristique diam sit amet, sollicitudin est. Sed ac
+                                        turpis a augue molestie fermentum. Quisque pharetra mauris ut volutpat
+                                        imperdiet. Praesent imperdiet iaculis risus ut pulvinar. In luctus eu nibh id.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                                        What is the turnaround time for receiving the result ?
+                                    </button>
+                                </h2>
+                                <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion2">
+                                    <div class="accordion-body">
+                                        Phasellus eget arcu venenatis, tristique diam sit amet, sollicitudin est. Sed ac
+                                        turpis a augue molestie fermentum. Quisque pharetra mauris ut volutpat
+                                        imperdiet. Praesent imperdiet iaculis risus ut pulvinar. In luctus eu nibh id.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq7" aria-expanded="false" aria-controls="faq7">
+                                        How can I stay updated on new projects or promotions ?
+                                    </button>
+                                </h2>
+                                <div id="faq7" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion2">
+                                    <div class="accordion-body">
+                                        Phasellus eget arcu venenatis, tristique diam sit amet, sollicitudin est. Sed ac
+                                        turpis a augue molestie fermentum. Quisque pharetra mauris ut volutpat
+                                        imperdiet. Praesent imperdiet iaculis risus ut pulvinar. In luctus eu nibh id.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq8" aria-expanded="false" aria-controls="faq8">
+                                        How can I access client proofs or previews ?
+                                    </button>
+                                </h2>
+                                <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion2">
+                                    <div class="accordion-body">
+                                        Phasellus eget arcu venenatis, tristique diam sit amet, sollicitudin est. Sed ac
+                                        turpis a augue molestie fermentum. Quisque pharetra mauris ut volutpat
+                                        imperdiet. Praesent imperdiet iaculis risus ut pulvinar. In luctus eu nibh id.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq10" aria-expanded="false" aria-controls="faq10">
+                                        What equipment and technology use?
+                                    </button>
+                                </h2>
+                                <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion2">
+                                    <div class="accordion-body">
+                                        Phasellus eget arcu venenatis, tristique diam sit amet, sollicitudin est. Sed ac
+                                        turpis a augue molestie fermentum. Quisque pharetra mauris ut volutpat
+                                        imperdiet. Praesent imperdiet iaculis risus ut pulvinar. In luctus eu nibh id.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="section pb-0 bg-text-color text-white">
+            <div class="r-container">
+                <div class="border-bottom">
+                    <div class="row row-cols-lg-2 row-cols-1">
+                        <div class="col col-lg-4 mb-3">
+                            <div class="d-flex flex-column gap-3">
+                                <img src="image/logo.png" alt="" class="img-fluid" width="160">
+                                <p>
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus convallis vitae sem
+                                    non bibendum. Aliquam a auctor ante. Sed euismod gravida sagittis ipsum.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col col-lg-8 mb-3">
+                            <div class="row row-cols-lg-3 row-cols-1">
+                                <div class="col mb-3">
+                                    <div class="d-flex flex-column gap-3">
+                                        <div class="pb-2 w-max-content pe-3">
+                                            <h4>Quick Links</h4>
+                                        </div>
+                                        <ul class="list gap-2">
+                                            <li>
+                                                <a href="services.html"
+                                                    class="link d-flex flex-row gap-3 align-items-center">
+                                                    <i class="fa-solid fa-caret-right"></i>
+                                                    Services
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="faq.html"
+                                                    class="link d-flex flex-row gap-3 align-items-center">
+                                                    <i class="fa-solid fa-caret-right"></i>
+                                                    FAQS
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="contact.html"
+                                                    class="link d-flex flex-row gap-3 align-items-center">
+                                                    <i class="fa-solid fa-caret-right"></i>
+                                                    Contact Us
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="" class="link d-flex flex-row gap-3 align-items-center">
+                                                    <i class="fa-solid fa-caret-right"></i>
+                                                    Terms & Conditions
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="" class="link d-flex flex-row gap-3 align-items-center">
+                                                    <i class="fa-solid fa-caret-right"></i>
+                                                    Privacy Policy
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="col mb-3">
+                                    <div class="d-flex flex-column gap-3">
+                                        <div class="pb-2 w-max-content pe-3">
+                                            <h4>Contact Us</h4>
+                                        </div>
+                                        <ul class="list gap-3">
+                                            <li>
+                                                <span class="font-2 d-flex flex-row gap-2">
+                                                    <div class="contact-item">
+                                                        <i class="fa-solid fa-sm fa-location-dot"></i>
+                                                    </div>
+                                                    KLLG st, No.99, Pku City, ID 28289
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <span class="font-2 d-flex flex-row gap-2">
+                                                    <div class="contact-item">
+                                                        <i class="fa-solid fa-sm fa-phone"></i>
+                                                    </div>
+                                                    0761-8523-398
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <span class="font-2 d-flex flex-row gap-2">
+                                                    <div class="contact-item">
+                                                        <i class="fa-solid fa-sm fa-envelope"></i>
+                                                    </div>
+                                                    hello@domainsite.com
+                                                </span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="col mb-3">
+                                    <div class="d-flex flex-column gap-3">
+                                        <div class="pb-2 w-max-content pe-3">
+                                            <h4>Working Hour</h4>
+                                        </div>
+                                        <ul class="list gap-3">
+                                            <li>
+                                                <span class="font-2">Monday - Friday :</span>
+                                                <span class="font-2 d-flex flex-row align-items-center gap-2">
+                                                    <div class="contact-item">
+                                                        <i class="fa-solid fa-sm fa-clock"></i>
+                                                    </div>
+                                                    08.30 Am - 09.00 PM
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <span class="font-2">Saturday - Sunday</span>
+                                                <span class="font-2 d-flex flex-row align-items-center gap-2">
+                                                    <div class="contact-item">
+                                                        <i class="fa-solid fa-sm fa-clock"></i>
+                                                    </div>
+                                                    09.30 Am - 08.00 PM
+                                                </span>
+                                            </li>
+                                        </ul>
+                                        <div class="social-container mb-lg-0 mb-3">
+                                            <a href="https://www.facebook.com" class="social-item-3">
+                                                <i class="fa-brands fa-xs fa-facebook-f"></i>
+                                            </a>
+                                            <a href="https://www.twitter.com" class="social-item-3">
+                                                <i class="fa-brands fa-xs fa-twitter"></i>
+                                            </a>
+                                            <a href="https://www.instagram.com" class="social-item-3">
+                                                <i class="fa-brands fa-xs fa-instagram"></i>
+                                            </a>
+                                            <a href="https://www.youtube.com" class="social-item-3">
+                                                <i class="fa-brands fa-xs fa-youtube"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex flex-xl-row flex-column py-3">
+                    <span class="text-center fs-6">
+                        Copyright © 2024 Rometheme. All Rights Reserved.
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="js/vendor/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/swiper-script.js"></script>
+    <script src="js/submit-form.js"></script>
+    <script src="js/vendor/isotope.pkgd.min.js"></script>
+    <script src="js/video_embedded.js"></script>
+    <script src="js/vendor/fslightbox.js"></script>
+</body>
+
+</html>
